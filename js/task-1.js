@@ -3,10 +3,10 @@ function isEnoughCapacity(products, containerSize) {
   for (const num of Object.values(products)) {
     sum += num;
   }
-  if (containerSize > sum) {
-    return true;
+  if (containerSize < sum) {
+    return false;
   }
-  return false;
+  return true;
 }
 
 console.log(isEnoughCapacity({ apples: 2, grapes: 3, carrots: 1 }, 8)); // true

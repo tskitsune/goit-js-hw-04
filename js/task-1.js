@@ -1,6 +1,6 @@
 function isEnoughCapacity(products, containerSize) {
   let sum = 0;
-  for (num of Object.values(products)) {
+  for (const num of Object.values(products)) {
     sum += num;
   }
   if (containerSize > sum) {
